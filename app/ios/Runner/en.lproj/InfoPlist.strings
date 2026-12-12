@@ -1,0 +1,4 @@
+"NSAlarmKitUsageDescription" = "We need the alarm so it rings at medicine time, even when the phone is locked.";
+"NSCameraUsageDescription" = "We need the camera to scan the pairing code and photograph the medicine box.";
+"NSLocalNetworkUsageDescription" = "The alarm needs the local network to work with the system.";
+"NSPhotoLibraryUsageDescription" = "We need your photos so you can choose a picture of the medicine box.";

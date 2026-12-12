@@ -1,0 +1,4 @@
+"NSAlarmKitUsageDescription" = "نحتاج المنبه عشان يرن وقت الدواء حتى والجوال مقفل.";
+"NSCameraUsageDescription" = "نحتاج الكاميرا عشان نمسح كود الربط ونصوّر علبة الدواء.";
+"NSLocalNetworkUsageDescription" = "يحتاج المنبه الشبكة المحلية عشان يشتغل مع النظام.";
+"NSPhotoLibraryUsageDescription" = "نحتاج الصور عشان تختار صورة علبة الدواء.";

@@ -1,0 +1,29 @@
+# Dawa Time — guard for hosts that serve this folder directly (e.g. uploaded into public_html).
+# Best practice: point the domain's document root at the "public" folder instead.
+
+Options -Indexes
+
+# Fail closed: without mod_rewrite nothing here may be served.
+<IfModule !mod_rewrite.c>
+    Require all denied
+</IfModule>
+
+<IfModule mod_rewrite.c>
+    RewriteEngine On
+
+    # Let the host's SSL validation (AutoSSL / ACME) through untouched.
+    RewriteRule ^\.well-known/ - [L]
+
+    # Never serve dotfiles (.env, .git, ...) or project internals.
+    RewriteRule (^|/)\. - [F,L]
+    RewriteRule ^(app|bootstrap|config|database|lang|resources|routes|storage|tests|vendor)(/|$) - [F,L]
+    RewriteRule ^(artisan|composer\.(json|lock)|package\.json|phpunit\.xml|vite\.config\.js|README\.md)$ - [F,L]
+
+    # Everything else is handled by public/.
+    RewriteCond %{REQUEST_URI} !(^|/)public/
+    RewriteRule ^(.*)$ public/$1 [L]
+</IfModule>
+
+<FilesMatch "^\.(?!well-known)">
+    Require all denied
+</FilesMatch>

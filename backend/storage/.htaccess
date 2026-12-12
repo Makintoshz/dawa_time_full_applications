@@ -1,0 +1,2 @@
+# Defense in depth: storage holds .env-adjacent secrets (fcm.json, logs).
+Require all denied

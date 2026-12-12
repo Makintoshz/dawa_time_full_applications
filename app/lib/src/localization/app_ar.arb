@@ -1,0 +1,259 @@
+{
+  "@@locale": "ar",
+  "appTitle": "وقت الدواء",
+  "modeChoiceTitle": "أهلًا بك في وقت الدواء",
+  "modeChoiceSubtitle": "اختر كيف بتستخدم هذا الجوال. تقدر تغيّره بعدين من الإعدادات.",
+  "modeChoiceFollower": "أنا المتابع",
+  "modeChoiceParent": "هذا جهاز الوالد",
+  "modeChoiceRegistering": "جاري تجهيز الجهاز",
+  "modeChoiceConfirmTitle": "تأكيد الاختيار",
+  "modeChoiceConfirmFollower": "بنجهّز هذا الجوال للمتابع، اللي يتابع أدوية والديه. متأكد؟",
+  "modeChoiceConfirmParent": "بنجهّز هذا الجوال للوالد، اللي ياخذ الدواء. متأكد؟",
+  "modeChoiceConfirm": "نعم، كمّل",
+  "registrationFailed": "ما قدرنا نسجّل الجهاز. تأكد من الاتصال وحاول مرة ثانية.",
+  "registrationRateLimited": "محاولات كثيرة من هذا الاتصال. جرّب بعد {minutes} دقيقة.",
+  "@registrationRateLimited": {
+    "placeholders": {
+      "minutes": {
+        "type": "int",
+        "example": "12"
+      }
+    }
+  },
+  "registrationRateLimitedNoWait": "محاولات كثيرة من هذا الاتصال. جرّب بعد شوي.",
+  "retry": "حاول مرة ثانية",
+  "parentsListTitle": "الوالدين",
+  "parentsListEmpty": "امسح الكود من جهاز الوالد عشان تبدأ",
+  "parentHomeTitle": "وقت الدواء",
+  "parentHomeEmpty": "ما فيه أدوية اليوم",
+  "pageNotFound": "الصفحة غير موجودة",
+  "qrPanelTitle": "خل المتابع يمسح هذا الكود",
+  "qrPanelHint": "من جوال المتابع: إضافة والد، ثم امسح الكود أو اكتب الرقم اللي تحته",
+  "qrPanelCountdown": "الكود يتجدد بعد {time}",
+  "@qrPanelCountdown": {
+    "placeholders": {
+      "time": {
+        "type": "String",
+        "example": "4:30"
+      }
+    }
+  },
+  "qrPanelFailed": "ما قدرنا نجهز الكود. تأكد من الاتصال وحاول مرة ثانية.",
+  "qrPanelSemantics": "كود الربط",
+  "qrPanelShortCodeSemantics": "رقم الربط {digits}",
+  "@qrPanelShortCodeSemantics": {
+    "placeholders": {
+      "digits": {
+        "type": "String",
+        "example": "1 2 3 4 5 6 7 8"
+      }
+    }
+  },
+  "parentSettingsTitle": "الإعدادات",
+  "addFollower": "إضافة متابع",
+  "addParent": "إضافة والد",
+  "parentsListFailed": "ما قدرنا نجيب القائمة. حاول مرة ثانية.",
+  "loading": "جاري التحميل",
+  "scanTitle": "امسح الكود من جهاز الوالد",
+  "scanNotOurCode": "هذا الكود مو من وقت الدواء.",
+  "scanTypeCode": "اكتب الرقم بدل التصوير",
+  "scanTypeCodeTitle": "اكتب رقم الربط",
+  "scanTypeCodeHint": "الرقم المكتوب تحت الكود في جوال الوالد",
+  "scanTypeCodeSubmit": "ربط",
+  "cameraDeniedReason": "نحتاج الكاميرا عشان نمسح الكود من جهاز الوالد.",
+  "openSettings": "افتح الإعدادات",
+  "claimChoiceTitle": "لمين هذا الجهاز؟",
+  "claimNewParent": "والد جديد",
+  "claimNewDeviceFor": "جهاز جديد لـ {name}",
+  "@claimNewDeviceFor": {
+    "placeholders": {
+      "name": {
+        "type": "String",
+        "example": "الوالدة"
+      }
+    }
+  },
+  "parentNameLabel": "اسم الوالد",
+  "parentNameRequired": "اكتب الاسم",
+  "parentNameTooLong": "الاسم أطول من ٥٠ حرف",
+  "save": "حفظ",
+  "pairingCodeInvalid": "الكود انتهى. اطلب من جهاز الوالد كود جديد.",
+  "pairingFailed": "ما قدرنا نكمل الربط. تأكد من الاتصال وحاول مرة ثانية.",
+  "pairingLinked": "تم ربطك بـ {name}",
+  "@pairingLinked": {
+    "placeholders": {
+      "name": {
+        "type": "String",
+        "example": "الوالدة"
+      }
+    }
+  },
+  "deviceReplacedNotice": "تم نقل البيانات لجهاز ثاني",
+  "unlinkParent": "إزالة من قائمتي",
+  "unlinkConfirmTitle": "إزالة {name} من قائمتك؟",
+  "@unlinkConfirmTitle": {
+    "placeholders": {
+      "name": {
+        "type": "String",
+        "example": "الوالدة"
+      }
+    }
+  },
+  "unlinkConfirmBody": "بياناته تبقى محفوظة، وتقدر ترجع تربطه بمسح الكود من جهازه.",
+  "cancel": "إلغاء",
+  "unlinkFailed": "ما قدرنا نشيله من القائمة. حاول مرة ثانية.",
+  "moreActions": "خيارات",
+  "medicinesTitle": "الأدوية",
+  "medicinesEmpty": "ما فيه أدوية للحين",
+  "addMedicine": "إضافة دواء",
+  "medicinesLoadFailed": "ما قدرنا نجيب الأدوية. حاول مرة ثانية.",
+  "medicineFormNewTitle": "دواء جديد",
+  "medicineFormEditTitle": "تعديل الدواء",
+  "medicineNameLabel": "اسم الدواء",
+  "medicineDoseLabel": "الجرعة",
+  "medicineDoseHint": "مثلاً: حبة واحدة",
+  "medicineTimesLabel": "أوقات الجرعات",
+  "addDoseTime": "إضافة وقت",
+  "foodRelationLabel": "مع الأكل",
+  "foodBefore": "قبل الأكل",
+  "foodAfter": "بعد الأكل",
+  "foodAny": "غير مهم",
+  "startDateLabel": "تاريخ البداية",
+  "endDateLabel": "تاريخ النهاية (اختياري)",
+  "fieldRequired": "هذا الحقل مطلوب",
+  "fieldTooLong": "أطول من ١٠٠ حرف",
+  "timesRequired": "أضف وقت واحد على الأقل",
+  "timesTooMany": "الحد ١٢ وقت",
+  "timesDuplicate": "هذا الوقت مكرر",
+  "endBeforeStart": "تاريخ النهاية قبل البداية",
+  "medicineSaveFailed": "ما قدرنا نحفظ الدواء. تأكد من الاتصال وحاول مرة ثانية.",
+  "removeDoseTime": "حذف الوقت",
+  "medicinePhotoPlaceholder": "بدون صورة",
+  "listSeparator": "، ",
+  "photoFieldLabel": "صورة علبة الدواء",
+  "photoAdd": "إضافة صورة",
+  "photoChange": "تغيير الصورة",
+  "photoFromCamera": "تصوير",
+  "photoFromGallery": "من المعرض",
+  "photoCameraDeniedReason": "نحتاج الكاميرا عشان تصوّر علبة الدواء.",
+  "photoUnreadable": "ما قدرنا نقرأ الصورة. جرّب صورة ثانية.",
+  "photoUploadFailed": "انحفظ الدواء، بس ما قدرنا نرفع الصورة. حاول مرة ثانية.",
+  "medicinePhotoLabel": "صورة الدواء",
+  "medicinePause": "إيقاف مؤقت",
+  "medicineResume": "استئناف",
+  "medicinePausedBadge": "موقوف",
+  "deleteMedicine": "احذف الدواء",
+  "deleteMedicineConfirmTitle": "تحذف {name}؟",
+  "@deleteMedicineConfirmTitle": {
+    "placeholders": {
+      "name": {
+        "type": "String",
+        "example": "دواء الضغط"
+      }
+    }
+  },
+  "deleteMedicineConfirmBody": "ينشال الدواء من جدول الوالد، وما تقدر ترجعه.",
+  "offlineBanner": "ما فيه اتصال",
+  "offlineEditBlocked": "ما فيه اتصال. الحفظ والتعديل يحتاجون إنترنت.",
+  "medicineActionFailed": "ما قدرنا نكمل. تأكد من الاتصال وحاول مرة ثانية.",
+  "alarmNotificationTitle": "وقت الدواء",
+  "alarmConfirm": "أخذته ✓",
+  "alarmSnooze": "أذكرني بعد شوي",
+  "alarmDone": "تم ✓",
+  "alarmAnnounce": "وقت الدواء: {name}، {dose}",
+  "@alarmAnnounce": {
+    "placeholders": {
+      "name": {
+        "type": "String",
+        "example": "دواء الضغط"
+      },
+      "dose": {
+        "type": "String",
+        "example": "حبة واحدة"
+      }
+    }
+  },
+  "permissionStepTitle": "نحتاج إذنك عشان المنبه يرن",
+  "permissionNotificationReason": "عشان يطلع لك تنبيه وقت الدواء.",
+  "permissionAlarmReason": "عشان المنبه يرن في وقته بالضبط.",
+  "permissionFullScreenReason": "عشان المنبه يطلع على الشاشة كاملة.",
+  "permissionAllow": "اسمح",
+  "nextDose": "الدواء الجاي: {time} — {names}",
+  "@nextDose": {
+    "placeholders": {
+      "time": {
+        "type": "String",
+        "example": "٨:٠٠"
+      },
+      "names": {
+        "type": "String",
+        "example": "دواء الضغط"
+      }
+    }
+  },
+  "nextDoseTomorrow": "بكرة",
+  "parentHomeRemainingTitle": "باقي أدوية اليوم",
+  "parentHomeLateHint": "فات وقته، اضغط إذا أخذته",
+  "batteryGuidanceTitle": "خلّ المنبه يرن دايم",
+  "batteryExemptionStep": "اسمح للتطبيق يشتغل بدون توفير البطارية",
+  "batterySettingsStep": "افتح إعدادات التطبيق",
+  "batteryStepDoneLabel": "تمت هالخطوة",
+  "batteryDone": "تم",
+  "batterySettingsEntry": "إعدادات البطارية",
+  "batteryMakerXiaomi": "في شاومي: الإعدادات ثم التطبيقات ثم وقت الدواء، وفعّل التشغيل التلقائي.",
+  "batteryMakerHuawei": "في هواوي: الإعدادات ثم البطارية ثم تشغيل التطبيقات، وخلّ وقت الدواء يدوي وفعّل كل الخيارات.",
+  "batteryMakerSamsung": "في سامسونج: الإعدادات ثم البطارية ثم حدود الاستخدام في الخلفية، وأضف وقت الدواء للتطبيقات اللي ما تنام أبد.",
+  "batteryMakerOppo": "في أوبو: الإعدادات ثم البطارية ثم وقت الدواء، وفعّل التشغيل التلقائي والنشاط في الخلفية.",
+  "batteryMakerVivo": "في فيفو: الإعدادات ثم البطارية ثم استهلاك الطاقة العالي في الخلفية، وفعّله لوقت الدواء.",
+  "doseMissedNotificationBody": "فيه جرعة ما تأكدت. افتح التطبيق للتفاصيل.",
+  "doseMissedChannelName": "جرعات ما تأكدت",
+  "notificationPermissionHint": "اسمح بالإشعارات عشان يوصلك تنبيه إذا فاتت جرعة.",
+  "todaySegment": "اليوم",
+  "doseStatusTaken": "أخذه",
+  "doseStatusPending": "باقي",
+  "doseStatusMissed": "فاته",
+  "doseStatusTakenLate": "أخذه متأخر",
+  "todayEmpty": "ما فيه أدوية اليوم",
+  "todayLoadFailed": "ما قدرنا نجيب جرعات اليوم. حاول مرة ثانية.",
+  "todayProgress": "{taken} من {total}",
+  "@todayProgress": {
+    "placeholders": {
+      "taken": {
+        "type": "String",
+        "example": "٢"
+      },
+      "total": {
+        "type": "String",
+        "example": "٣"
+      }
+    }
+  },
+  "followerSettingsTitle": "الإعدادات",
+  "settingsGearTooltip": "الإعدادات",
+  "languageEntry": "اللغة",
+  "languageDevice": "لغة الجهاز",
+  "languageArabic": "العربية",
+  "languageEnglish": "English",
+  "deleteAllEntry": "حذف بياناتي والبدء من جديد",
+  "deleteAllConfirm": "احذف وابدأ من جديد",
+  "deleteAllParentBody": "بنحذف ملف الوالد كله: الأدوية والصور والسجل، عند كل المتابعين.",
+  "deleteAllFollowerBody": "بنحذف ربطك بالوالدين. إذا كنت المتابع الوحيد لوالد، نحذف بياناته كلها.",
+  "deleteAllOffline": "ما فيه اتصال. جرّب لما يرجع النت.",
+  "deleteAllFailed": "ما قدرنا نحذف البيانات الحين.",
+  "deleteAllStartOver": "بعدها ترجع لشاشة البداية وتختار وضع الجوال من جديد.",
+  "startOverBack": "رجوع",
+  "startOverTitle": "ترجع لاختيار الوضع؟",
+  "startOverBody": "هذا الجوال ما انربط بأحد بعد، فما راح يضيع أي شي.",
+  "startOverConfirm": "ارجع",
+  "aboutEntry": "عن التطبيق",
+  "aboutVersion": "الإصدار {version}",
+  "@aboutVersion": {
+    "placeholders": {
+      "version": {
+        "type": "String",
+        "example": "1.0.0"
+      }
+    }
+  },
+  "profileDeletedNotice": "تم حذف البيانات"
+}
