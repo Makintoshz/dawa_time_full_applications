@@ -5,7 +5,7 @@ Dawa Time reminds your father or mother to take their medicines on time, and let
 العربية: [README.ar.md](README.ar.md)
 
 <p align="center">
-  <img src="images/image1.png" alt="Dawa Time installed on the iPhone home screen" width="260">
+  <img src="images/image1.png" alt="Dawa Time installed on the iPhone home screen" height="780">
 </p>
 
 > [!WARNING]

@@ -5,7 +5,7 @@
 English: [README.md](README.md)
 
 <p align="center">
-  <img src="images/image1.png" alt="تطبيق وقت الدواء على شاشة الآيفون" width="260">
+  <img src="images/image1.png" alt="تطبيق وقت الدواء على شاشة الآيفون" height="780">
 </p>
 
 > [!WARNING]
