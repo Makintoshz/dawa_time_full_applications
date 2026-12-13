@@ -4,8 +4,24 @@ Dawa Time reminds your father or mother to take their medicines on time, and let
 
 العربية: [README.ar.md](README.ar.md)
 
+<p align="center">
+  <img src="images/image1.png" alt="Dawa Time installed on the iPhone home screen" width="260">
+</p>
+
 > [!WARNING]
 > **Disclaimer.** Dawa Time is a reminder tool, **not a medical device**, and it does not give medical advice. It is provided **"as is", without any warranty**. Alarms, notifications, sync and pairing depend on the phone, its settings and battery optimization, the network, push services and the server, and any of them can fail, be delayed or stop working. The authors and contributors are **not liable** for any missed, late, duplicated or wrong dose, any failed or delayed alarm or alert, any loss or exposure of data, any downtime, or any other harm or loss arising from using or being unable to use this software. Always follow the instructions of your doctor or pharmacist, and do not rely on this app as the only safeguard for medicines that matter to someone's health. If you run your own server, you are responsible for operating, securing and backing it up.
+
+## Screenshots
+
+<div align="center">
+  <img src="images/image2.png" alt="Welcome screen: choose the follower or the parent's phone" height="780">
+  &nbsp;&nbsp;&nbsp;
+  <img src="images/image3.png" alt="Welcome screen in Arabic" height="780">
+  <br>
+  <img src="images/image4.png" alt="Pairing: the follower scans the QR code shown on the parent's phone" height="780">
+  &nbsp;&nbsp;&nbsp;
+  <img src="images/image5.png" alt="New medicine form on the follower's phone" height="780">
+</div>
 
 ## Features
 
@@ -36,10 +52,10 @@ On Android and on iPhone with iOS 26 or newer the alarm is a real full-screen al
 
 ## Repository layout
 
-| Folder | What it is |
-|---|---|
+| Folder                          | What it is                                                                                                         |
+| ------------------------------- | ------------------------------------------------------------------------------------------------------------------ |
 | [`backend/`](backend/README.md) | The Laravel API (PHP 8.3+, MySQL). Runs on shared cPanel hosting, with a browser install wizard and one cron line. |
-| [`app/`](app/README.md) | The Flutter app for Android and iOS. |
+| [`app/`](app/README.md)         | The Flutter app for Android and iOS.                                                                               |
 
 ## Requirements
 
